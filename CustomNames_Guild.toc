@@ -5,6 +5,7 @@
 ## Author: Jods
 ## X-Curse-Project-ID: 1116103
 ## X-Wago-ID: qKQxr16x
+## IconTexture: Interface\AddOns\CustomNames_Guild\Media\Logo.tga
 ## RequiredDeps: CustomNames
 ## OptionalDeps: ViragDevTool
 ## Category-enUS: User Interface
